@@ -10,4 +10,5 @@
    * Start with where you think the issue is most likely coming from. Is the state as you would expect it to be at that point? If so, the problem occurs after this point. If not, then the problem occurs earlier in your code.
 3. Utilize resources at your disposal.
    * When pair programming, your pair is your first and most important resource. Discuss the problem with your pair, and brainstorm solutions.
-   * Other resources include, but are not limited to: lecture notes, curriculum/hw notes, the official ruby and mdn docs
+   * Other resources include, but are not limited to: lecture notes, curriculum/hw notes, and the official ruby/mdn docs.
+   * When all else fails 
