@@ -1,6 +1,6 @@
 # Steps for proper debugging
 
-0. Understand how your code works and keep to good coding practices.
+0. Understand how your code works and adhere to good coding practices.
    * The best cure is prevention. If you understand your code and keep to good coding practices, you'll not only be less prone to making errors, but fixing the errors will be easier.
    * You can't debug your code properly if you don't understand your code. As you're writing your code, make sure that you know exactly what each line of code does. While pairing, don't be afraid to ask for clarification!
 1. Identify the problem:
