@@ -13,4 +13,4 @@
 3. Utilize the resources at your disposal.
    * When pair programming, your pair is your first and most important resource. Discuss the problem with your pair, and brainstorm solutions.
    * Other resources include, but are not limited to: lecture notes, curriculum/hw notes, and official documentation.
-   * Feel free to hit the ask a question button!
+   * Make peace with your god (the TA's). Feel free to hit the ask a question button!
