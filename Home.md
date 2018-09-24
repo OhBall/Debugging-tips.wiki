@@ -4,6 +4,7 @@
    * The best cure is prevention. If you follow the above, you'll not only be less prone to making errors, but fixing the errors will be easier.
    * You can't debug your code properly if you don't understand your code. As you're writing your code, ask yourself what each line of code does. While pairing, don't be afraid to ask for clarification!
 1. Identify the problem:
+   * Read your error messages. Ruby and JavaScript errors are usually quite explicit about what threw the error.
    * What is the behavior that we want/expect?
    * How does the current behavior differ from the expected behavior?
 2. Identify what is causing the problem:
